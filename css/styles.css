@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    min-height: 100vh;
+}
+
+.header {
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.header .titulo {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.btn-carrito {
+    background-color: #ff7b00;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn-carrito:hover {
+    background-color: #ff9b33;
+}
+
+.contenedor-productos {
+    width: 100%;
+    padding: 40px;
+}
+
+.contenedor-productos h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+}
+
+#contenedorProductos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    justify-items: center;
+}
+
+#contenedorProductos .producto {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    width: 100%;
+    max-width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#contenedorProductos .producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+#contenedorProductos img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#contenedorProductos h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+#contenedorProductos p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+button {
+    cursor: pointer;
+    font-weight: 600;
+    border: none;
+}
+
+.productoAgregar {
+    background-color: #ff7b00;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.productoAgregar:hover {
+    background-color: #ff9b33;
+}
+
+.acciones button {
+    background-color: #ff7b00;
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.acciones button:hover {
+    background-color: #ff9b33;
+}
+
+#contenedorCarrito {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding-bottom: 130px;
+}
+
+.item-carrito {
+    width: 220px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.item-carrito img {
+    width: 150px;
+    display: block;
+    margin: 0 auto;
+}
+
+.acciones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.total-carrito {
+    position: fixed;
+    bottom: 20px;
+    right: 25px;
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 9999;
+    min-width: 200px;
+}
+
+.total-carrito h2 {
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+}
+
+.total-carrito #vaciarCarrito {
+    background-color: #ff7b00;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+}
+
+.total-carrito #vaciarCarrito:hover {
+    background-color: #ff9b33;
+}
+
+.mi-toast {
+    font-weight: 600;
+}
+
+.checkout-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 40px;
+}
+
+.checkout-form, .checkout-resumen {
+    width: 48%;
+    background: #f4f4f4;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.checkout-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.checkout-resumen {
+    border-left: 2px solid #ccc;
+}
+
+.resumen-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.resumen-img {
+    width: 60px;
+}
+
+.btn-finalizar {
+    background-color: #28a745
+}
+
+.btn-finalizar:hover {
+    background-color: #228B22
+}
+
+.compra-exitosa-main {
+    max-width: 700px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+#detalleCompra {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.boton-volver {
+    margin-top: 20px;
+}

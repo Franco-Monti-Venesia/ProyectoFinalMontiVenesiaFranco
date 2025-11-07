@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "tipo": "Fideos",
+    "precio": 4000,
+    "descripcion": "Fideos frescos de harina.",
+    "imagen": "./img/fideos.png"
+  },
+  {
+    "id": 2,
+    "tipo": "Ñoquis",
+    "precio": 4400,
+    "descripcion": "Ñoquis suaves de papa.",
+    "imagen": "./img/ñoquis.png"
+  },
+  {
+    "id": 3,
+    "tipo": "Ravioles",
+    "precio": 7500,
+    "descripcion": "Ravioles rellenos.",
+    "imagen": "./img/ravioles.png"
+  },
+  {
+    "id": 4,
+    "tipo": "Sorrentinos",
+    "precio": 8000,
+    "descripcion": "Sorrentinos de jamón y queso.",
+    "imagen": "./img/sorrentinos.png"
+  }
+]
